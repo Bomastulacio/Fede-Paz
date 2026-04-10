@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://assets.calendly.com https://cdn.tailwindcss.com https://fonts.googleapis.com; connect-src 'self' https://calendly.com https://api.calendly.com https://example.com; img-src 'self' data: https:; style-src 'self' 'unsafe-inline' https://cdn.tailwindcss.com https://fonts.googleapis.com; font-src https://fonts.gstatic.com; frame-src https://calendly.com https://assets.calendly.com;">
+  <meta name="referrer" content="no-referrer-when-downgrade">
+  <title>Federico Paz — Ingeniería Legal para Sociedades Anónimas</title>
+  <meta name="description" content="Federico Paz — Abogado especializado en Sociedades Anónimas. Asesoría ágil, estratégica y preventiva para empresarios, directores e inversores." />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="antialiased text-gray-100 bg-[#0b1220] font-inter">
+  <header class="fixed top-0 left-0 right-0 z-40 backdrop-blur bg-black/30">
+    <div class="max-w-5xl mx-auto flex items-center justify-between p-4 md:p-6">
+      <a href="#hero" class="text-white font-semibold flex items-center gap-3">
+        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" aria-hidden><rect width="24" height="24" rx="6" fill="#0f1724"/><path d="M6 18L18 6" stroke="#c9a94b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="hidden sm:inline">Federico Paz</span>
+      </a>
+      <nav class="hidden md:flex gap-6 items-center text-sm">
+        <a href="#services" class="hover:text-gray-200">Servicios</a>
+        <a href="#about" class="hover:text-gray-200">Sobre mí</a>
+        <a href="#contact" class="hover:text-gray-200">Contacto</a>
+        <a href="#contact" class="ml-3 inline-block bg-[#c9a94b] text-[#08101a] px-4 py-2 rounded-md font-semibold hover:opacity-95">Agendar Consulta</a>
+      </nav>
+      <button id="nav-toggle" class="md:hidden p-2 text-gray-200">☰</button>
+    </div>
+    <div id="mobile-nav" class="md:hidden hidden px-4 pb-4">
+      <a href="#services" class="block py-2">Servicios</a>
+      <a href="#about" class="block py-2">Sobre mí</a>
+      <a href="#contact" class="block py-2">Contacto</a>
+      <a href="#contact" class="block py-2 mt-2 bg-[#c9a94b] text-[#08101a] px-4 py-2 rounded-md font-semibold text-center">Agendar Consulta</a>
+    </div>
+  </header>
+
+  <main class="pt-28">
+    <section id="hero" class="max-w-5xl mx-auto px-6 py-24 md:py-36 text-center">
+      <h1 class="text-4xl md:text-5xl font-playfair leading-tight text-white">Ingeniería Legal para Sociedades Anónimas</h1>
+      <p class="mt-6 text-lg md:text-xl text-gray-300 max-w-3xl mx-auto">Asesoría especializada en constitución, estructuración y resolución de conflictos societarios. Estrategias ágiles que previenen riesgos y protegen la gobernanza de su empresa.</p>
+      <div class="mt-8 flex justify-center gap-4">
+        <a href="#contact" class="bg-[#c9a94b] text-[#08101a] px-6 py-3 rounded-md font-semibold shadow-md hover:shadow-lg">Agendar Consulta</a>
+        <a href="#services" class="border border-gray-600 px-6 py-3 rounded-md text-gray-200 hover:bg-gray-900/40">Ver Servicios</a>
+      </div>
+      <p class="mt-6 text-sm text-gray-400">Consultas iniciales por videollamada — Disponibilidad en 48 horas</p>
+    </section>
+
+    <section id="services" class="bg-transparent border-t border-gray-800 py-16">
+      <div class="max-w-5xl mx-auto px-6">
+        <h2 class="text-2xl font-playfair text-white">Especialización</h2>
+        <p class="mt-2 text-gray-400">Servicios diseñados para directores, inversores y fundadores que necesitan soluciones societarias precisas.</p>
+
+        <div class="mt-8 grid gap-6 grid-cols-1 md:grid-cols-2 lg:grid-cols-4">
+          <article class="card p-6 rounded-lg bg-[#071023] border border-gray-800 hover:translate-y-[-4px] transition-transform">
+            <h3 class="font-semibold text-white">Constitución y Estructuración de S.A.</h3>
+            <p class="mt-2 text-gray-300 text-sm">Diseño de estatutos, acuerdos de socios y estructuras accionarias optimizadas para crecimiento y gobernanza.</p>
+          </article>
+
+          <article class="card p-6 rounded-lg bg-[#071023] border border-gray-800 hover:translate-y-[-4px] transition-transform">
+            <h3 class="font-semibold text-white">Resolución de Conflictos Societarios</h3>
+            <p class="mt-2 text-gray-300 text-sm">Mediación estratégica, negociaciones y representación en asambleas y directorios.</p>
+          </article>
+
+          <article class="card p-6 rounded-lg bg-[#071023] border border-gray-800 hover:translate-y-[-4px] transition-transform">
+            <h3 class="font-semibold text-white">Mantenimiento & Compliance</h3>
+            <p class="mt-2 text-gray-300 text-sm">Actas, convocatorias, seguimiento de obligaciones y cumplimiento societario continuo.</p>
+          </article>
+
+          <article class="card p-6 rounded-lg bg-[#071023] border border-gray-800 hover:translate-y-[-4px] transition-transform">
+            <h3 class="font-semibold text-white">Fusiones & Adquisiciones (M&A)</h3>
+            <p class="mt-2 text-gray-300 text-sm">Due diligence, pactos de accionistas y estructuras de transacción para pymes y startups.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="py-16">
+      <div class="max-w-5xl mx-auto px-6 grid gap-8 md:grid-cols-2 items-center">
+        <div class="order-2 md:order-1">
+          <h2 class="text-2xl font-playfair text-white">Sobre Federico Paz</h2>
+          <p class="mt-3 text-gray-300">Soy Federico Paz, abogado especializado en derecho societario. A mis 30 años combino rigor jurídico y agilidad tecnológica para ofrecer soluciones prácticas, personalizadas y orientadas al negocio.</p>
+          <p class="mt-4 text-gray-300">Mi enfoque: menos burocracia, más estrategia. Trabajo con fundadores y directivos para anticipar conflictos, estructurar correctamente participaciones y garantizar gobernanza clara.</p>
+          <div class="mt-6">
+            <a href="#contact" class="inline-block bg-transparent border border-gray-600 px-4 py-2 rounded-md text-gray-200 hover:bg-gray-900/40">Solicitar evaluación</a>
+            <a href="https://www.linkedin.com" target="_blank" class="ml-3 text-sm text-gray-400">LinkedIn</a>
+          </div>
+        </div>
+        <div class="order-1 md:order-2 flex justify-center md:justify-end">
+          <div class="w-48 h-48 rounded-lg overflow-hidden bg-gray-800">
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=400&auto=format&fit=crop&ixlib=rb-1.2.1&s=placeholder" width="192" height="192" loading="lazy" alt="Retrato profesional de Federico Paz" class="w-full h-full object-cover">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="method" class="bg-transparent border-t border-gray-800 py-16">
+      <div class="max-w-5xl mx-auto px-6 text-center">
+        <h3 class="text-xl font-playfair text-white">Cómo trabajamos</h3>
+        <p class="mt-2 text-gray-400">Proceso claro y eficiente: diagnóstico, estrategia y ejecución.</p>
+        <div class="mt-8 flex flex-col md:flex-row gap-6 justify-center">
+          <div class="p-6 bg-[#071023] rounded-lg border border-gray-800 w-64">
+            <strong class="text-white">Diagnóstico</strong>
+            <p class="mt-2 text-gray-300 text-sm">Evaluación rápida de la estructura societaria y riesgos.</p>
+          </div>
+          <div class="p-6 bg-[#071023] rounded-lg border border-gray-800 w-64">
+            <strong class="text-white">Estrategia</strong>
+            <p class="mt-2 text-gray-300 text-sm">Propuesta accionable y acuerdos a medida.</p>
+          </div>
+          <div class="p-6 bg-[#071023] rounded-lg border border-gray-800 w-64">
+            <strong class="text-white">Ejecución</strong>
+            <p class="mt-2 text-gray-300 text-sm">Documentación, representación y seguimiento operativo.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="py-16">
+      <div class="max-w-3xl mx-auto px-6">
+        <h2 class="text-2xl font-playfair text-white text-center">Contacto & Agendamiento</h2>
+        <p class="mt-2 text-gray-400 text-center">Completa el formulario o agenda directamente una reunión.</p>
+
+        <div class="mt-8 grid md:grid-cols-2 gap-8">
+          <form id="contact-form" class="space-y-4 bg-[#071023] p-6 rounded-lg border border-gray-800" data-webhook="https://example.com/webhook" aria-labelledby="contact-heading">
+            <h3 id="contact-heading" class="sr-only">Formulario de contacto</h3>
+            <label class="block text-sm text-gray-300">Nombre completo<input required name="name" id="input-name" class="mt-1 w-full bg-transparent border border-gray-700 rounded-md p-2 text-gray-100" autocomplete="name"/></label>
+            <label class="block text-sm text-gray-300">Correo electrónico<input required type="email" name="email" class="mt-1 w-full bg-transparent border border-gray-700 rounded-md p-2 text-gray-100"/></label>
+            <label class="block text-sm text-gray-300">Empresa / Cargo<input name="company" class="mt-1 w-full bg-transparent border border-gray-700 rounded-md p-2 text-gray-100"/></label>
+            <label class="block text-sm text-gray-300">Mensaje<textarea name="message" rows="4" class="mt-1 w-full bg-transparent border border-gray-700 rounded-md p-2 text-gray-100"></textarea></label>
+            <!-- Honeypot to deter bots (hidden to users) -->
+            <label style="display:none">Si ve esto, deje vacío<input name="hp_email" tabindex="-1" autocomplete="off"/></label>
+            <div id="form-status" role="status" aria-live="polite" class="text-sm text-gray-400"></div>
+            <div class="flex items-center gap-4">
+              <button type="submit" class="bg-[#c9a94b] text-[#08101a] px-4 py-2 rounded-md font-semibold">Enviar mensaje</button>
+              <button id="calendly-btn" type="button" class="border border-gray-700 px-4 py-2 rounded-md text-gray-200">Agendar en Calendly</button>
+            </div>
+            <p class="text-xs text-gray-500">Al enviar aceptas nuestra política de privacidad.</p>
+          </form>
+
+          <div class="p-6 rounded-lg border border-gray-800 bg-[#071023]">
+            <div id="calendly-embed" class="w-full h-96 bg-gray-900/20 rounded-md overflow-hidden">
+              <!-- Calendly inline widget: reemplace la URL por su enlace real de Calendly -->
+              <div class="calendly-inline-widget" data-url="https://calendly.com/federico-paz/30min" style="min-width:320px;height:100%;"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-gray-800 py-6">
+    <div class="max-w-5xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between text-sm text-gray-500">
+      <div>© 2026 Federico Paz — Derecho Societario</div>
+      <div class="flex gap-4 items-center">
+        <a href="#" class="hover:text-gray-300">Política de privacidad</a>
+        <a href="mailto:contacto@federicopaz.legal" class="hover:text-gray-300">contacto@federicopaz.legal</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript"></script>
+  <script src="script.js"></script>
+</body>
+</html>
